@@ -36,6 +36,7 @@
   border-radius: 10px;
   overflow: hidden;
   transition: transform 0.3s ease;
+  cursor: pointer;
 }
 
 .card-produto:hover {
@@ -177,6 +178,28 @@
   text-align: center;
   color: #78604c;
   padding: 30px;
+}
+
+.card-produto {
+  cursor: pointer;
+}
+
+.lista-produtos .card-produto .informacoes-produto button.botao-detalhes {
+  background-color: #78604c;
+  color: #ffffff;
+  display: block;
+  width: 100%;
+  padding: 14px 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lista-produtos .card-produto .informacoes-produto button.botao-detalhes:hover {
+  background-color: #5c4838;
 }
 
 /* RESPONSIVIDADE */

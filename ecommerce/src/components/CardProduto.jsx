@@ -1,9 +1,13 @@
-import "../styles/produtos.css";
+import { useNavigate } from "react-router-dom";
 
 function CardProduto({ produto }) {
-  return (
-    <article className="card-produto">
+  const navegar = useNavigate();
 
+  return (
+    <article
+      className="card-produto"
+      onClick={() => navegar(`/produtos/${produto.id}`)}
+    >
       <img
         src={produto.imagem}
         alt={produto.nome}
@@ -11,7 +15,6 @@ function CardProduto({ produto }) {
       />
 
       <div className="informacoes-produto">
-
         <span className="categoria-produto">
           {produto.categoria}
         </span>
@@ -24,8 +27,17 @@ function CardProduto({ produto }) {
           R$ {produto.preco.toFixed(2).replace(".", ",")}
         </strong>
 
+        <button
+          type="button"
+          className="botao-detalhes"
+          onClick={(evento) => {
+            evento.stopPropagation();
+            navegar(`/produtos/${produto.id}`);
+          }}
+        >
+          Ver detalhes
+        </button>
       </div>
-
     </article>
   );
 }
