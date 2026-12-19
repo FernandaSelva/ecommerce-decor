@@ -104,6 +104,81 @@
   color: #ffffff;
 }
 
+.campo-busca {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto 25px;
+  padding: 14px 18px;
+  border: 1px solid #c9b9a8;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  color: #292521;
+  background-color: #fff;
+}
+
+.campo-busca:focus {
+  border-color: #78604c;
+}
+
+.nenhum-produto {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #78604c;
+  padding: 30px;
+}
+
+/* CAMPO DE BUSCA */
+
+.campo-busca {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto 25px;
+  padding: 14px 18px;
+  border: 1px solid #c9b9a8;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  color: #292521;
+  background-color: #fff;
+}
+
+.campo-busca:focus {
+  border-color: #78604c;
+}
+
+/* ORDENAÇÃO */
+
+.ordenacao-produtos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 35px;
+  color: #78604c;
+}
+
+.ordenacao-produtos select {
+  padding: 10px 15px;
+  border: 1px solid #c9b9a8;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #78604c;
+  cursor: pointer;
+  outline: none;
+}
+
+/* NENHUM PRODUTO ENCONTRADO */
+
+.nenhum-produto {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #78604c;
+  padding: 30px;
+}
+
 /* RESPONSIVIDADE */
 
 @media (max-width: 900px) {
