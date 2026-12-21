@@ -4,6 +4,8 @@
     --cor-bg-erro:#ffdae5;
     --cor-sucesso:#008000;
     --cor-bg-sucesso:#e1ffda;
+    --cor-btn-submit: #78604c;
+    --cor-placehorder: #757575a9;
 }
 
 /* ---------- Organização ---------- */
@@ -20,10 +22,10 @@ form.parceria-form {
     flex-direction: column;
     align-items: center;
     gap: 1rem;
-    padding: .8rem;
+    padding: .8rem 2.5rem;
     
     border: 1px solid var(--cor-borda);
-    border-radius: 1rem;
+    border-radius: .5rem;
     box-shadow: 5px 5px 5px #00000049;
     margin-left: -5px;
 
@@ -36,7 +38,6 @@ form.parceria-form {
     width: 100%;
     justify-content: space-between;
     gap: .5rem
-    
 }
 
 .form-lin-men-parceria {
@@ -50,6 +51,10 @@ form.parceria-form {
 
 /* ---------- Inputs ---------- */
 
+label {
+    font-weight: 600;
+}
+
 .campo-parceria, #profissao::picker(select), select.profissao-parceria {
     font-size: 14px !important;
 }
@@ -60,27 +65,30 @@ form.parceria-form {
     padding: .5rem;
     color: var(--cor-texto);
 
-    border-radius: .9rem;
-    background-color: var(--cor-campo);
+    border: none;
+    border-bottom: 2px solid var(--cor-borda);
+    border-right: 2px solid var(--cor-borda);
+    border-radius: .4rem;
+    background-color: var(--cor-branco);
+}
+
+.campo-parceria::placeholder {
+  color: var(--cor-placehorder);
+  opacity: 1;
 }
 
 .campo-parceria:disabled {
     background-color: #7575754b;
-    border-top: 2px solid #000;
-    border-left: 2px solid #000;
+    border-bottom: 2px solid var(--cor-borda);
+    border-right: 2px solid var(--cor-borda);
 }
 
 .campo-parceria:focus{
     outline: none;
 }
 
-#profissao,
-#profissao::picker(select) {
-    appearance: base-select;
-}
-
 .profissao-placeholder {
-  color: #757575 !important;
+  color: var(--cor-placehorder) !important;
 }
 
 #profissao{
@@ -90,57 +98,66 @@ form.parceria-form {
     color: var(--cor-texto);
 
     border: none;
-    border-top: 2px solid #000;
-    border-left: 2px solid #000;
+    border-bottom: 2px solid var(--cor-borda);
+    border-right: 2px solid var(--cor-borda);
 
-    border-radius: .9rem;
-    background-color: var(--cor-campo);
+    border-radius: .4rem;
+    background-color: var(--cor-branco);
 
     cursor: pointer;
     font-family: inherit;
     font-size: inherit;
 }
 
-select#profissao::picker-icon {
-  color: #757575;
-  transition: rotate 0.2s ease;
-}
-
-select#profissao:open::picker-icon {
-  rotate: 180deg;
-}
-
 #selecione{
-    color: #757575;
+    color: var(--cor-placehorder);
 }
 
-#profissao option {
-    padding: 0rem .75rem;
-    border-radius: .5rem;
-    cursor: pointer;
-}
+@supports (appearance: base-select){
 
-#profissao option:hover,
-#profissao option:focus {
-    background-color: var(--cor-campo);
-}
+    #profissao, #profissao::picker(select) {
+        appearance: base-select;
+        outline-color: var(--cor-destaque);
+    }
+    
+    select#profissao::picker-icon {
+        color: #757575;
+        transition: rotate 0.2s ease;
+    }
 
-#profissao option:checked {
-    background-color: var(--cor-destaque);
-    color: var(--cor-branco);
-}
+    select#profissao:open::picker-icon {
+        rotate: 180deg;
+    }
 
-#profissao option::checkmark {
-    display: none;
-}
+    #profissao option {
+        padding: 0rem .75rem;
+        border-radius: .5rem;
+        cursor: pointer;
+        outline-color: var(--cor-destaque);
+    }
 
-select#profissao::picker(select) {
-    background: var(--cor-branco);
-    border: 1px solid var(--cor-borda);
-    border-radius: .9rem;
-    box-shadow: 0 4px 12px #00000033;
-    padding: .25rem;
-    margin-top: 4px;
+    #profissao option:hover, #profissao option:focus {
+        background-color: var(--cor-campo);
+    }
+
+    #profissao option:checked {
+        background-color: var(--cor-destaque);
+        color: var(--cor-branco);
+    }
+
+    #profissao option::checkmark {
+        display: none;
+    }
+
+    select#profissao::picker(select) {
+        background: var(--cor-branco);
+        border: 1px solid var(--cor-borda);
+        border-radius: .9rem;
+        box-shadow: 0 4px 12px #00000033;
+        padding: .25rem;
+        margin-top: 4px;
+    }
+
 }
 
 #mensagem-Interesse {
@@ -152,44 +169,51 @@ select#profissao::picker(select) {
     color: var(--cor-texto);
     resize: none;
 
-    border-top: 2px solid #000;
-    border-left: 2px solid #000;
+    border: none;
+    border-bottom: 2px solid var(--cor-borda);
+    border-right: 2px solid var(--cor-borda);
 
-    border-radius: .9rem;
-    background-color: var(--cor-campo);
+    border-radius: .4rem;
+    background-color: var(--cor-branco);
 }
 
 #mensagem-Interesse:focus{
     outline: none;
 }
 
+#mensagem-Interesse::placeholder {
+  color: var(--cor-placehorder);
+  opacity: 1;
+}
+
 .btn-submit {
-    border-radius: .5rem;
+    width: 90%;
+    border-radius: 8px;
+    margin-top: 0.4rem;
     padding: .5rem;
-    border: 2px solid var(--cor-borda);
+    border: 2px none var(--cor-borda);
 
-    background-color: var(--cor-destaque);
+    font-weight: 600;
+    color: var(--cor-branco);
+    background-color: var(--cor-btn-submit);
+    outline-color: var(--cor-destaque);
 }
 
 .btn-submit:hover {
-    color: var(--cor-destaque);
-}
-
-.btn-submit:hover {
-    background-color: var(--cor-hover);
+    background-color: #5c4838;
 }
 
 /* ---------- Erro | Susseso ---------- */
 
-#p-erro, #p-sucesso {
+#p-erro-parceria, #p-sucesso-parceria {
     display: flex;
     align-self: stretch;
     justify-content: center;
-    margin: 0.5rem -0.8rem 0 -0.8rem;
-    padding: 0 0.8rem;
+    margin: 0.5rem -2.5rem 0 -2.5rem;
+    padding: 0 2.5rem;
 }
 
-#p-erro {
+#p-erro-parceria {
     color: var(--cor-erro);
     background-color: var(--cor-bg-erro);
 }
@@ -204,7 +228,7 @@ select#profissao::picker(select) {
     font-size: 14px;
 }
 
-#p-sucesso {
+#p-sucesso-parceria {
     color: var(--cor-sucesso);
     background-color: var(--cor-bg-sucesso);
 }

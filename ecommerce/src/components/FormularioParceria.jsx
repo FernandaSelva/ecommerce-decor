@@ -134,7 +134,7 @@ function FormularioParceria() {
                 </div>
 
                 <div className='form-lin-parceria'>
-                    <label htmlFor="registro">Registro (CAU/CREA):</label>
+                    <label htmlFor="registro">Registro:</label>
                     <input 
                         className="campo-parceria"
                         type="text"
@@ -182,7 +182,7 @@ function FormularioParceria() {
                 
                 
                 <div className='form-lin-men-parceria'>
-                    <label htmlFor="Interesse">Interesse na parceria:</label>
+                    <label htmlFor="mensagem-Interesse">Interesse na parceria:</label>
 
                         <textarea
                             id="mensagem-Interesse"
@@ -193,8 +193,8 @@ function FormularioParceria() {
 
                 </div>
 
-                {erro && <p id='p-erro'>{erro}</p>}
-                {sucesso && <p id='p-sucesso'>{sucesso}</p>}
+                {erro && <p id='p-erro-parceria'>{erro}</p>}
+                {sucesso && <p id='p-sucesso-parceria'>{sucesso}</p>}
 
                 <button className='btn-submit' type="submit">Enviar</button>
             </div>
