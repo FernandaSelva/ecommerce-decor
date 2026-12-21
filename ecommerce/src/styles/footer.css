@@ -1,0 +1,78 @@
+.footer {
+  background: var(--texto);
+  color: var(--fundo-principal);
+  padding: 45px 9% 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 30px;
+  padding-bottom: 30px;
+}
+
+.footer-brand h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.footer-brand p,
+.footer-column p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  color: var(--bege);
+  line-height: 1.7;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-column h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.footer-column a {
+  color: var(--bege);
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  transition: color 0.3s;
+}
+
+.footer-column a:hover {
+  color: var(--branco);
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--marrom);
+  padding-top: 17px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  color: var(--bege);
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
