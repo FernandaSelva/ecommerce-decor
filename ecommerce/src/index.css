@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* RESET GERAL */
 
 * {
   margin: 0;
@@ -5,13 +8,92 @@
   box-sizing: border-box;
 }
 
-html, body, #root {
-  width: 100%;
-  min-height: 100%;
+html {
+  scroll-behavior: smooth;
 }
 
-#root {
-  max-width: none;
-  margin: 0;
-  padding: 0;
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #f5f1eb;
+  color: #292521;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* TÍTULOS */
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* BOTÕES */
+
+button {
+  font-family: 'Lato', sans-serif;
+  cursor: pointer;
+}
+
+/* LINKS */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* IMAGENS */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* CAMPOS DE FORMULÁRIO */
+
+input,
+select,
+textarea {
+  font-family: 'Lato', sans-serif;
+}
+
+/* CORES DO PROJETO */
+
+:root {
+  --cor-fundo: #f5f1eb;
+  --cor-branco: #ffffff;
+  --cor-texto: #292521;
+  --cor-secundaria: #78604c;
+  --cor-destaque: #a18469;
+  --cor-borda: #c9b9a8;
+  --cor-hover: #5c4838;
+}
+
+/* SELEÇÃO DE TEXTO */
+
+::selection {
+  background-color: #a18469;
+  color: #ffffff;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f5f1eb;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #a18469;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #78604c;
 }

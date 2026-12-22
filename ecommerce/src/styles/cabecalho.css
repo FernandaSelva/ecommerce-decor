@@ -1,0 +1,84 @@
+.cabecalho {
+  width: 100%;
+  min-height: 85px;
+  padding: 15px 8%;
+  background-color: #ffffff;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-bottom: 1px solid #e8dfd5;
+}
+
+/* LOGO */
+
+.logo-leferic {
+  color: #292521;
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-decoration: none;
+}
+
+/* BOTÃO CARRINHO */
+
+.botao-carrinho {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 11px 20px;
+  background-color: #78604c;
+  color: #ffffff;
+
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.botao-carrinho:hover {
+  background-color: #5c4838;
+  transform: translateY(-2px);
+}
+
+/* CONTADOR */
+
+.contador-carrinho {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 23px;
+  height: 23px;
+  padding: 0 5px;
+
+  background-color: #ffffff;
+  color: #78604c;
+
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+  .cabecalho {
+    padding: 15px 5%;
+  }
+
+  .logo-leferic {
+    font-size: 23px;
+    letter-spacing: 2px;
+  }
+
+  .botao-carrinho {
+    padding: 10px 13px;
+    font-size: 12px;
+  }
+}

@@ -1,5 +1,5 @@
 .footer {
-  background: var(--texto);
+  background: #c2ac99;
   color: var(--fundo-principal);
   padding: 45px 9% 20px;
 }
@@ -41,15 +41,18 @@
 }
 
 .footer-column a {
-  color: var(--bege);
+  font-size: 13px;
+  font-weight: 500;
+  color: black;
   text-decoration: none;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 11px;
   transition: color 0.3s;
+   transition: border-bottom 0.3s;
+  border-bottom: 1px solid transparent ;
 }
 
 .footer-column a:hover {
-  color: var(--branco);
+   color: #875732;
+  border-bottom: 1px solid #875732 ;
 }
 
 .footer-bottom {

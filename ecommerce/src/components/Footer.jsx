@@ -1,3 +1,7 @@
+import { Link } from "react-router-dom";
+import '../styles/footer.css';
+
+
 function Footer() {
   return (
     <footer className="footer">
@@ -13,8 +17,14 @@ function Footer() {
 
         <div className="footer-column">
           <h3>Navegação</h3>
-          <a href="/">Início</a>
-          <a href="/#sobre">Sobre nós</a>
+          <nav className="navigation">
+          <Link to="/">Início</Link>
+          <Link to="/sobre">Sobre nós</Link>
+          <Link to="/produtos">Produtos</Link>
+          <Link to="/parceria">Parceria</Link>
+          <Link to="/contato">Contato</Link>
+          <Link to="/carrinho">Carrinho</Link>
+        </nav>
         </div>
 
       </div>

@@ -1,5 +1,9 @@
+import '../styles/sobre.css';
+
 function Sobre() {
   return (
+    <>  
+    
     <section className="about-section" id="sobre">
 
       <div className="about-image">
@@ -27,7 +31,9 @@ function Sobre() {
       </div>
 
     </section>
+    
+    </>
   );
 }
 
-export default About;
+export default Sobre;

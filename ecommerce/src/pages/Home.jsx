@@ -1,5 +1,10 @@
+import '../styles/home.css';
+
 function Home() {
+
   return (
+    <> 
+    
     <main id="inicio">
       <section className="hero">
         <div className="hero-content">
@@ -21,6 +26,8 @@ function Home() {
         </div>
       </section>
     </main>
+   
+ </>
   );
 }
 

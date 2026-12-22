@@ -1,0 +1,195 @@
+:root {
+    --cor-campo: #D8C8B5;
+    --cor-erro:#ff0000;
+    --cor-bg-erro:#ffdae5;
+    --cor-sucesso:#008000;
+    --cor-bg-sucesso:#e1ffda;
+    --cor-placehorder: #757575a9;
+}
+
+/* ---------- Organização ---------- */
+
+form.contato-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-card-contato {
+    display: flex;
+    width: 25rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: .8rem;
+    
+    border: 1px solid var(--cor-borda);
+    border-radius: .5rem;
+    box-shadow: 5px 5px 5px #00000049;
+    margin-left: -5px;
+
+    background-color: var(--cor-branco);
+}
+
+.form-lin-contato {
+    position: relative;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    gap: .5rem
+    
+}
+
+.form-lin-men-contato {
+    display: flex;
+
+    align-items: flex-start;
+    flex-direction: column;
+    
+    gap: .5rem;
+}
+
+/* ---------- Inputs ---------- */
+
+.campo-contato {
+    height: 1.8rem;
+    width: 19rem;
+    padding: .5rem;
+
+    color: var(--cor-texto);
+
+    border: none;
+    border-bottom: 2px solid var(--cor-borda);
+    border-right: 2px solid var(--cor-borda);
+    border-radius: .4rem;
+    background-color: var(--cor-branco);
+}
+
+.campo-contato::placeholder {
+  color: var(--cor-placehorder);
+  opacity: 1;
+}
+
+.campo-contato:focus{
+    outline: none;
+}
+
+#mensagem-contato {
+    height: 9rem;
+    width: 23.2rem;
+    max-width: 23.2rem;
+    margin: -.5rem;
+    padding: .5rem;
+    color: var(--cor-texto);
+    resize: none;
+
+    border: none;
+    border-bottom: 2px solid var(--cor-borda);
+    border-right: 2px solid var(--cor-borda);
+
+    border-radius: .9rem;
+    background-color: var(--cor-branco);
+}
+
+#mensagem-contato:focus{
+    outline: none;
+}
+
+#mensagem-contato::placeholder {
+  color: var(--cor-placehorder);
+  opacity: 1;
+}
+
+.btn-submit {
+    width: 90%;
+    border-radius: 8px;
+    margin-top: 0.4rem;
+    padding: .5rem;
+    border: 2px none var(--cor-borda);
+
+    font-weight: 600;
+    color: var(--cor-branco);
+    background-color: var(--cor-btn-submit);
+    outline-color: var(--cor-destaque);
+}
+
+.btn-submit:hover {
+    background-color: #5c4838;
+}
+
+/* ---------- Erro | Susseso ---------- */
+
+#p-erro, #p-sucesso {
+    display: flex;
+    align-self: stretch;
+    justify-content: center;
+    margin: 1rem -0.8rem 0 -0.8rem;
+    padding: 0 0.8rem;
+}
+
+#p-erro {
+    color: var(--cor-erro);
+    background-color: var(--cor-bg-erro);
+}
+
+#regex-erro-contato {
+    position: absolute;
+    top: 1.6rem;
+    right: 6.4rem;
+    z-index: 1;
+
+    color: var(--cor-erro);
+    font-size: 15px;
+}
+
+#p-sucesso {
+    color: var(--cor-sucesso);
+    background-color: var(--cor-bg-sucesso);
+}
+
+@media (max-width: 400px){
+
+    form.contato-form {
+        width: 100%;
+    }
+
+    .campo-contato {
+        width: 100%;
+    }
+
+    .form-card-contato {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .form-lin-contato {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .form-lin-men-contato {
+        width: 100%;
+        align-items: center;
+        flex-direction: column;
+    
+        gap: .5rem;
+    }
+
+    #mensagem-contato{
+        width: 100%;
+        max-width: none;
+    }
+
+    #regex-erro-contato {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 3.8rem;
+        text-align: center;
+        white-space: nowrap;
+        color: var(--cor-erro);
+        z-index: 1;
+    }
+
+}

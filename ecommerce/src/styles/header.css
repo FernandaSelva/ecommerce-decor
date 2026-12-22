@@ -1,6 +1,6 @@
 .header {
   width: 100%;
-  background: var(--fundo-principal);
+  background: #fff;
   border-bottom: 1px solid var(--bege);
 }
 
@@ -19,7 +19,7 @@
   font-size: 27px;
   font-weight: 600;
   letter-spacing: 2px;
-  color: var(--texto);
+  color: black;
   text-decoration: none;
 }
 
@@ -31,16 +31,18 @@
 }
 
 .navigation a {
-  font-family: 'Montserrat', sans-serif;
   font-size: 13px;
   font-weight: 500;
-  color: var(--texto);
+  color: black;
   text-decoration: none;
   transition: color 0.3s;
+   transition: border-bottom 0.3s;
+  border-bottom: 1px solid transparent ;
 }
 
 .navigation a:hover {
-  color: var(--marrom);
+  color: #875732;
+  border-bottom: 1px solid #875732 ;
 }
 
 .header-actions {

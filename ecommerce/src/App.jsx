@@ -1,37 +1,35 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
-import Header from './components/Header';
-import Footer from './components/Footer';
+import { Routes, Route } from "react-router-dom";
 
-import Home from './pages/Home';
-import Sobre from './pages/sobre';
+import Header from "./components/Header";
+import Footer from "./components/Footer";
 
-import './styles/global.css';
-import './styles/header.css';
-import './styles/home.css';
-import './styles/sobre.css';
-import './styles/footer.css';
+import Home from "./pages/Home";
+import Sobre from "./pages/sobre";
 
-function HomePage() {
-  return (
-    <>
-      <Home />
-      <Sobre />
-    </>
-  );
-}
+import Produtos from "./pages/produtos";
+import DetalhesProduto from "./pages/DetalhesProduto";
+import Carrinho from "./pages/Carrinho";
+import Contato from "./pages/Contato";
+import Parceria from "./pages/Parceria";
 
 function App() {
   return (
-    <BrowserRouter>
+    <>
       <Header />
 
       <Routes>
-        <Route path="/" element={<HomePage />} />
+        <Route path="/" element={<Home />} />
+        <Route path="/sobre" element={<Sobre />} />
+        <Route path="/produtos" element={<Produtos />} />
+        <Route path="/produtos/:id" element={<DetalhesProduto />} />
+        <Route path="/carrinho" element={<Carrinho />} />
+        <Route path="/contato" element={<Contato />} />
+        <Route path="/parceria" element={<Parceria />} />
       </Routes>
 
       <Footer />
-    </BrowserRouter>
+    </>
   );
 }
 

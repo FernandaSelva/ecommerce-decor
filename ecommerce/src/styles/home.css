@@ -14,7 +14,7 @@
 
 .hero-content {
   max-width: 580px;
-  color: var(--branco);
+  color: #ebe3d5;
 }
 
 .hero-content span {
@@ -36,17 +36,18 @@
 
 .hero-button {
   display: inline-block;
-  background: var(--marrom);
-  color: var(--branco);
+  background: #b57c5a;
+  color: #fff;
   text-decoration: none;
   padding: 16px 28px;
   font-size: 13px;
   font-family: 'Montserrat', sans-serif;
   transition: background 0.3s;
+  border-radius: 4px;
 }
 
 .hero-button:hover {
-  background: var(--texto);
+  background: #bf9b87;
 }
 
 @media (max-width: 768px) {
