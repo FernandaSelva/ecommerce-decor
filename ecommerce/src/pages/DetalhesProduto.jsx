@@ -3,8 +3,6 @@ import { useState } from "react";
 import produtos from "../data/produtos";
 import { useCarrinho } from "../context/CarrinhoContext";
 import "../styles/detalhesProdutos.css";
-import Header from '../components/Header';
-import Footer from '../components/Footer';
 
 function DetalhesProduto() {
   const { id } = useParams();

@@ -1,8 +1,5 @@
-import { Link } from 'react-router-dom';
 import FormularioParceria from '../components/FormularioParceria'
 import '../styles/Parceria.css'
-import Header from '../components/Header';
-import Footer from '../components/Footer';
 
 function Parceria() {
   return (

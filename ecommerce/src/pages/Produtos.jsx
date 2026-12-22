@@ -3,8 +3,6 @@ import produtos from "../data/produtos";
 import CardProduto from "../components/CardProduto";
 import FiltroCategoria from "../components/FiltroCategoria";
 import "../styles/produtos.css";
-import Header from '../components/Header';
-import Footer from '../components/Footer';
 
 function Produtos() {
   const [categoriaSelecionada, setCategoriaSelecionada] = useState("Todos");
