@@ -3,8 +3,6 @@ import produtos from "../data/produtos";
 import CardProduto from "../components/CardProduto";
 import FiltroCategoria from "../components/FiltroCategoria";
 import "../styles/produtos.css";
-import Header from '../components/Header';
-import Footer from '../components/Footer';
 
 function Produtos() {
   const [categoriaSelecionada, setCategoriaSelecionada] = useState("Todos");
@@ -62,6 +60,8 @@ function Produtos() {
         {/* Campo de busca */}
         <input
           type="text"
+          id="busca-produto"
+          name="busca-produto"
           placeholder="Buscar produto..."
           className="campo-busca"
           value={busca}

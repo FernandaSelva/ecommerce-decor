@@ -2,6 +2,7 @@
   background: #c2ac99;
   color: var(--fundo-principal);
   padding: 45px 9% 20px;
+  margin-top: auto;
 }
 
 .footer-container {

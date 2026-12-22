@@ -1,8 +1,6 @@
 import { useCarrinho } from "../context/CarrinhoContext";
 import { useNavigate } from "react-router-dom";
 import "../styles/carrinho.css";
-import Header from '../components/Header';
-import Footer from '../components/Footer';
 
 function Carrinho() {
   const navegar = useNavigate();

@@ -7,7 +7,7 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Sobre from "./pages/sobre";
 
-import Produtos from "./pages/produtos";
+import Produtos from "./pages/Produtos";
 import DetalhesProduto from "./pages/DetalhesProduto";
 import Carrinho from "./pages/Carrinho";
 import Contato from "./pages/Contato";
