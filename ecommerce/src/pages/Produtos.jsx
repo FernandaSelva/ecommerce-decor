@@ -62,6 +62,8 @@ function Produtos() {
         {/* Campo de busca */}
         <input
           type="text"
+          id="busca-produto"
+          name="busca-produto"
           placeholder="Buscar produto..."
           className="campo-busca"
           value={busca}
